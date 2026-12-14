@@ -1,0 +1,18 @@
+# Java EE 8 — Bookstore
+
+> Java-EE-8-Lernprojekt am Beispiel einer Buchhandlung. Architektur, Persistenz und Webservices mit GlassFish, Gradle und deutschsprachiger JavaDoc.
+
+Bookstore example for learning Java EE 8. The German guide covers the application architecture, persistence, web services and GlassFish setup.
+
+Die Projektpflege ruht seit dem 04.12.2025.
+
+## Einstieg
+
+- [Projektübersicht](https://raw.githubusercontent.com/adrianweidig/Java_J2EE/master/README.md)
+- [Anwendung](https://github.com/adrianweidig/Java_J2EE/tree/master/src/main)
+- [Build und Abhängigkeiten](https://raw.githubusercontent.com/adrianweidig/Java_J2EE/master/build.gradle)
+- [JavaDoc](https://github.com/adrianweidig/Java_J2EE/blob/master/docs/de_DE/overview-summary.html)
+
+## Projekthinweise
+
+- [Lizenz](https://raw.githubusercontent.com/adrianweidig/Java_J2EE/master/LICENSE)

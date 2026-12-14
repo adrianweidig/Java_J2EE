@@ -14,6 +14,8 @@
 
 ---
 
+**English** · Bookstore example for learning Java EE 8. The German guide covers the application architecture, persistence, web services and GlassFish setup. [llms.txt](llms.txt)
+
 ## 📖 Über dieses Projekt
 
 Dieses Repository enthält eine **vollständige Java EE 8 Enterprise-Anwendung**, die als **Bücherverwaltungssystem (
